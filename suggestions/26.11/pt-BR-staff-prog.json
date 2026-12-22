@@ -78,5 +78,85 @@
   {
     "msgid": "Cannot print more than 1000 barcodes at a time.",
     "msgstr": "Não é possível imprimir mais de 1000 códigos de barras por vez."
+  },
+  {
+    "msgid": "The notice was converted to a print notice, which is waiting to be printed.",
+    "msgstr": "O aviso foi convertido em um aviso para impressão e está aguardando para ser impresso."
+  },
+  {
+    "msgid": ", as a print notice of the Patrons module.",
+    "msgstr": ", como aviso para impressão do módulo Patrons."
+  },
+  {
+    "msgid": "The notice cannot be converted to a print notice because the CONVERTED_TO_PRINT notice does not exist. Create it in ",
+    "msgstr": "O aviso não pode ser convertido em aviso para impressão porque o aviso CONVERTED_TO_PRINT não existe. Crie-o em "
+  },
+  {
+    "msgid": "The notice cannot be converted to a print notice because the CONVERTED_TO_PRINT notice has an error. Check it in ",
+    "msgstr": "O aviso não pode ser convertido em aviso para impressão porque o aviso CONVERTED_TO_PRINT possui um erro. Verifique-o em "
+  },
+  {
+    "msgid": "Printing a notice will mark it as printed.",
+    "msgstr": "Ao imprimir um aviso, ele será marcado como impresso."
+  },
+  {
+    "msgid": "Converted to print notice %s",
+    "msgstr": "Convertido para aviso para impressão %s"
+  },
+  {
+    "msgid": "[% t(",
+    "msgstr": "[% t("
+  },
+  {
+    "msgid": "Total across all payment types; bankable subset (%s) shown in parentheses",
+    "msgstr": "Total por tipo de pagamento; subconjunto elegível para operações bancárias (%s) mostrado entre parênteses"
+  },
+  {
+    "msgid": "Both",
+    "msgstr": "Ambos"
+  },
+  {
+    "msgid": "[% labels.join(",
+    "msgstr": "[% labels.join("
+  },
+  {
+    "msgid": "Your report has been queued as job #%s. It is highlighted below. ",
+    "msgstr": "Seu relatório foi colocado na fila como tarefa #%s. O relatório está destacado abaixo. "
+  },
+  {
+    "msgid": "No reports are running right now.",
+    "msgstr": "Nenhum relatório está sendo executado no momento."
+  },
+  {
+    "msgid": "%sh %sm",
+    "msgstr": "%sh %sm"
+  },
+  {
+    "msgid": "%sm %ss",
+    "msgstr": "%d min %d seg"
+  },
+  {
+    "msgid": "Could not cancel the job: %s",
+    "msgstr": "Não foi possível cancelar a tarefa: %s"
+  },
+  {
+    "msgid": "The saved report this job referenced no longer exists",
+    "msgstr": "O relatório salvo a esta tarefa não existe mais"
+  },
+  {
+    "msgid": "The selected template changes the record source and you do not have permission to set record sources.",
+    "msgstr": "O modelo selecionado altera a fonte do registro, mas você não tem permissão para definir fontes de registro."
+  },
+  {
+    "msgid": "The record source is set on bibliographic records modified with this template. It is ignored for authority records.",
+    "msgstr": "A fonte do registro é definida nos registros bibliográficos modificados com este modelo. Essa configuração é ignorada nos registros de autoridade."
+  },
+  {
+    "msgid": "Only the most recent %s notices matching the search are shown, use the search filters to narrow the results.",
+    "msgstr": "Somente os %s avisos mais recentes que correspondem à pesquisa são exibidos; utilize os filtros de pesquisa para restringir os resultados."
+  },
+  {
+    "msgid": "The selected modification template sets a record source and you do not have permission to set record sources.",
+    "msgstr": "O modelo de modificação selecionado define uma fonte do registro, mas você não tem permissão para definir fontes de registro."
   }
 ]

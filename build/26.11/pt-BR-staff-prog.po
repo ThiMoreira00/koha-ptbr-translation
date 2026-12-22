@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 26.11.00.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 03:07+0000\n"
-"PO-Revision-Date: 2026-10-24 03:00+0000\n"
-"Last-Translator: Rebeca Moura <rebecamoura@ibict.br>\n"
+"PO-Revision-Date: 2026-12-22 20:43-0300\n"
+"Last-Translator: Thiago Moreira <thi.moreira@outlook.com.br>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-BR\n"
 "MIME-Version: 1.0\n"
@@ -4564,6 +4564,9 @@ msgid ""
 "been modified. Its record source is locked and you do not have permission to"
 " edit it."
 msgstr ""
+"Itens foram adicionados ao registro bibliográfico %s, mas o próprio registro"
+" não foi modificado. Sua fonte de registro está bloqueada e você não tem "
+"permissão para editá-lo."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:6
 #, c-format
@@ -4927,6 +4930,8 @@ msgid ""
 "Only the Regular usage is stored, the usage for text and data mining (TDM) "
 "is not."
 msgstr ""
+"Apenas o uso regular é armazenado; o uso para mineração de texto e dados "
+"(TDM) não é."
 
 #. %1$s:  m.message | html
 #. %2$s:  m.code | html
@@ -5941,6 +5946,8 @@ msgid ""
 "These saved report results do not exist, or the report they belong to has "
 "been deleted."
 msgstr ""
+"Estes resultados de relatório salvos não existem ou o relatório ao qual "
+"pertencem foi excluído."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:34
 #, c-format
@@ -13823,6 +13830,8 @@ msgid ""
 "This record had problems that were automatically repaired when it was last "
 "saved or loaded."
 msgstr ""
+"Este registro tinha problemas que foram reparados automaticamente quando foi"
+" salvo ou carregado pela última vez."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/metadata_repairs.inc:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/oai_set_mappings.tt:57
@@ -14265,6 +14274,8 @@ msgid ""
 "Dates blocked in the picker are unavailable due to other bookings on this "
 "item"
 msgstr ""
+"As datas bloqueadas no seletor estão indisponíveis devido a outras reservas "
+"deste item."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/extend_booking.inc:35
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:126
@@ -17184,7 +17195,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:666
 #, c-format
 msgid "Test the SIP2 messages a SIP2 account would return "
-msgstr ""
+msgstr "Testar as mensagens SIP2 que uma conta SIP2 retornaria "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:669
 #, fuzzy, c-format
@@ -17199,7 +17210,7 @@ msgstr "Exemplares pertencentes às seguintes bibliotecas: "
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:675
 #, c-format
 msgid "Delete item lists owned by others / public "
-msgstr ""
+msgstr "Excluir listas de itens pertencentes a outros usuários ou ao público "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:678
 #, fuzzy, c-format
@@ -24041,7 +24052,7 @@ msgstr "Day.js v1.11.2"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:1084
 #, c-format
 msgid "DOMPurify.js"
-msgstr ""
+msgstr "DOMPurify.js"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:1085
 #, fuzzy, c-format
@@ -24487,7 +24498,7 @@ msgstr "Planejamento"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:1202
 #, c-format
 msgid "Tannin gettext localization library v1.2.0"
-msgstr ""
+msgstr "Biblioteca de localização Tannin gettext v1.2.0"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:1204
 #, c-format
@@ -39783,6 +39794,7 @@ msgstr "de: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:372
 msgid "This group will be unlinked from all record sources. Continue?"
 msgstr ""
+"Este grupo será desvinculado de todas as fontes de registros. Continuar?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:522
 #, c-format
@@ -45577,7 +45589,7 @@ msgstr "Editar registro"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:107
 #, c-format
 msgid "to review the affected fields and confirm the data is correct."
-msgstr ""
+msgstr "revisar os campos afetados e confirmar que os dados estão corretos."
 
 #. I
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/MARCdetail.tt:103
@@ -48140,7 +48152,7 @@ msgstr "Os seguintes subcampos importantes não são preenchidos:"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:98
 msgid "This error was already resolved. Refreshing the page."
-msgstr "Este erro já foi resolvido. Atualizando a página."
+msgstr "Esse erro já foi resolvido. Atualizando a página."
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:98
@@ -48180,6 +48192,8 @@ msgid ""
 "This record had encoding issues that could not be repaired, so it cannot be "
 "loaded for editing."
 msgstr ""
+"Este registro possui problemas de codificação que não podem ser reparados, "
+"portanto não pode ser carregado para edição."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:924
 #, fuzzy, c-format
@@ -48194,6 +48208,10 @@ msgid ""
 "ensure the data is correct. If data appears to be missing or incorrect, edit"
 " and re-save the record."
 msgstr ""
+"Este registro não pôde ser salvo como está e foi modificado automaticamente "
+"antes do salvamento. O registro foi salvo com sucesso, mas revise-o para "
+"garantir que os dados estejam corretos. Se os dados parecem ausentes ou "
+"incorretos, edite e salve novamente o registro."
 
 #. %1$s:  marc21_fixlen.failed.join(',') | html
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:936
@@ -49103,6 +49121,8 @@ msgid ""
 "has metadata that cannot be read, so the records cannot be merged. Please "
 "repair the record first."
 msgstr ""
+"possui metadados que não podem ser lidos, portanto os registros não podem "
+"ser mesclados. Repare o registro primeiro."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:71
 #, c-format
@@ -49110,6 +49130,8 @@ msgid ""
 "The merged record could not be saved because it contains characters that are"
 " not valid XML. The merge has been aborted."
 msgstr ""
+"O registro mesclado não pôde ser salvo porque contém caracteres inválidos "
+"para XML. O processo de mesclagem foi cancelado."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:76
 #, c-format
@@ -49127,6 +49149,8 @@ msgid ""
 "The merged record could not be saved as-is and was automatically modified "
 "before saving. Please "
 msgstr ""
+"O registro mesclado não pôde ser salvo como está e foi automaticamente "
+"modificado antes do salvamento. Por favor "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:85
 #, fuzzy, c-format
@@ -49161,6 +49185,8 @@ msgid ""
 "had problems that were automatically repaired. If you continue, the merged "
 "record will contain the repaired data. "
 msgstr ""
+"houve problemas que foram reparados automaticamente. Se continuar, o "
+"registro mesclado conterá os dados reparados. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:242
 #, c-format
@@ -55612,7 +55638,7 @@ msgstr "Imprimir intervalo"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-edit-range.tt:58
 msgid "Cannot print more than 1000 barcodes at a time."
-msgstr "Não é possível imprimir mais de 1.000 códigos de barras por vez."
+msgstr "Não é possível imprimir mais de 1000 códigos de barras por vez."
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-edit-range.tt:58
@@ -59188,12 +59214,14 @@ msgstr "Não existem exemplares de %s"
 msgid ""
 "The notice was converted to a print notice, which is waiting to be printed."
 msgstr ""
+"O aviso foi convertido em um aviso para impressão e está aguardando para ser"
+" impresso."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:61
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:138
 #, c-format
 msgid ", as a print notice of the Patrons module."
-msgstr ""
+msgstr ", como aviso para impressão do módulo Patrons."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:61
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:138
@@ -59202,6 +59230,8 @@ msgid ""
 "The notice cannot be converted to a print notice because the "
 "CONVERTED_TO_PRINT notice does not exist. Create it in "
 msgstr ""
+"O aviso não pode ser convertido em aviso para impressão porque o aviso "
+"CONVERTED_TO_PRINT não existe. Crie-o em "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:65
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:142
@@ -59216,6 +59246,8 @@ msgid ""
 "The notice cannot be converted to a print notice because the "
 "CONVERTED_TO_PRINT notice has an error. Check it in "
 msgstr ""
+"O aviso não pode ser convertido em aviso para impressão porque o aviso "
+"CONVERTED_TO_PRINT possui um erro. Verifique-o em "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:68
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:145
@@ -59227,7 +59259,7 @@ msgstr "O novo proprietário não foi mais encontrado."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:150
 #, c-format
 msgid "Printing a notice will mark it as printed."
-msgstr "A impressão de uma notificação irá marcá-la como impressa."
+msgstr "Ao imprimir um aviso, ele será marcado como impresso."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:90
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:170
@@ -59373,7 +59405,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:259
 #, c-format
 msgid "Converted to print notice %s"
-msgstr ""
+msgstr "Convertido para aviso para impressão %s"
 
 #. For the first occurrence,
 #. %1$s:  matches.0 | html
@@ -59652,7 +59684,7 @@ msgstr "Você está tentando anular mais do que o valor da taxa."
 #. IFRAME
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/print_notice.tt:33
 msgid "[% t("
-msgstr ""
+msgstr "[% t("
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/printfeercpt.tt:38
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/printinvoice.tt:38
@@ -62252,6 +62284,8 @@ msgstr "Renda (dinheiro)"
 msgid ""
 "Total across all payment types; bankable subset (%s) shown in parentheses"
 msgstr ""
+"Total por tipo de pagamento; subconjunto elegível para operações bancárias "
+"(%s) mostrado entre parênteses"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/pos/registers.tt:173
 #, fuzzy, c-format
@@ -64775,7 +64809,7 @@ msgstr "Você precisa selecionar um ou mais relatórios para excluir"
 #. SPAN
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:3062
 msgid "[% labels.join("
-msgstr ""
+msgstr "[% labels.join("
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:3076
 #, c-format
@@ -65135,6 +65169,8 @@ msgstr "Selecione nenhuma para ver todas as bibliotecas"
 #, c-format
 msgid "Your report has been queued as job #%s. It is highlighted below. "
 msgstr ""
+"Seu relatório foi colocado na fila como tarefa #%s. O relatório está "
+"destacado abaixo. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:62
 #, fuzzy, c-format
@@ -65149,7 +65185,7 @@ msgstr "não está funcionando"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:72
 #, c-format
 msgid "No reports are running right now."
-msgstr ""
+msgstr "Nenhum relatório está sendo executado no momento."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:79
 #, fuzzy, c-format
@@ -65200,12 +65236,12 @@ msgstr "%s seção"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
 msgid "%sh %sm"
-msgstr ""
+msgstr "%sh %sm"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
 msgid "%sm %ss"
-msgstr ""
+msgstr "%d min %d seg"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -65229,7 +65265,7 @@ msgstr "Excluir relatório guardado"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
 msgid "Could not cancel the job: %s"
-msgstr ""
+msgstr "Não foi possível cancelar a tarefa: %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
@@ -65260,7 +65296,7 @@ msgstr "Os seguintes registros não puderam ser excluídos:"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
 msgid "The saved report this job referenced no longer exists"
-msgstr ""
+msgstr "O relatório salvo a esta tarefa não existe mais"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
@@ -70624,6 +70660,8 @@ msgid ""
 "The selected template changes the record source and you do not have "
 "permission to set record sources."
 msgstr ""
+"O modelo selecionado altera a fonte do registro, mas você não tem permissão "
+"para definir fontes de registro."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_record_modification.tt:306
 #, fuzzy, c-format
@@ -73258,6 +73296,8 @@ msgid ""
 "The record source is set on bibliographic records modified with this "
 "template. It is ignored for authority records."
 msgstr ""
+"A fonte do registro é definida nos registros bibliográficos modificados com "
+"este modelo. Essa configuração é ignorada nos registros de autoridade."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/marc_modification_templates.tt:180
 #, fuzzy, c-format
@@ -73864,6 +73904,8 @@ msgid ""
 "Only the most recent %s notices matching the search are shown, use the "
 "search filters to narrow the results."
 msgstr ""
+"Somente os %s avisos mais recentes que correspondem à pesquisa são exibidos;"
+" utilize os filtros de pesquisa para restringir os resultados."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:157
 #, fuzzy, c-format
@@ -74656,6 +74698,8 @@ msgid ""
 "The selected modification template sets a record source and you do not have "
 "permission to set record sources."
 msgstr ""
+"O modelo de modificação selecionado define uma fonte do registro, mas você "
+"não tem permissão para definir fontes de registro."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/stage-marc-import.tt:80
 #, c-format
