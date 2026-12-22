@@ -1,0 +1,82 @@
+[
+  {
+    "msgid": "Items were added to bibliographic record %s, but the record itself has not been modified. Its record source is locked and you do not have permission to edit it.",
+    "msgstr": "Itens foram adicionados ao registro bibliográfico %s, mas o próprio registro não foi modificado. Sua fonte de registro está bloqueada e você não tem permissão para editá-lo."
+  },
+  {
+    "msgid": "Only the Regular usage is stored, the usage for text and data mining (TDM) is not.",
+    "msgstr": "Apenas o uso regular é armazenado; o uso para mineração de texto e dados (TDM) não é."
+  },
+  {
+    "msgid": "Report completed. %s rows returned.",
+    "msgstr": "Relatório concluído. %s linhas retornadas."
+  },
+  {
+    "msgid": "These saved report results do not exist, or the report they belong to has been deleted.",
+    "msgstr": "Estes resultados de relatório salvos não existem ou o relatório ao qual pertencem foi excluído."
+  },
+  {
+    "msgid": "This record had problems that were automatically repaired when it was last saved or loaded.",
+    "msgstr": "Este registro tinha problemas que foram reparados automaticamente quando foi salvo ou carregado pela última vez."
+  },
+  {
+    "msgid": "Dates blocked in the picker are unavailable due to other bookings on this item",
+    "msgstr": "As datas bloqueadas no seletor estão indisponíveis devido a outras reservas deste item."
+  },
+  {
+    "msgid": "Test the SIP2 messages a SIP2 account would return ",
+    "msgstr": "Testar as mensagens SIP2 que uma conta SIP2 retornaria "
+  },
+  {
+    "msgid": "Delete item lists owned by others / public ",
+    "msgstr": "Excluir listas de itens pertencentes a outros usuários ou ao público "
+  },
+  {
+    "msgid": "DOMPurify.js",
+    "msgstr": "DOMPurify.js"
+  },
+  {
+    "msgid": "Tannin gettext localization library v1.2.0",
+    "msgstr": "Biblioteca de localização Tannin gettext v1.2.0"
+  },
+  {
+    "msgid": "This group will be unlinked from all record sources. Continue?",
+    "msgstr": "Este grupo será desvinculado de todas as fontes de registros. Continuar?"
+  },
+  {
+    "msgid": "to review the affected fields and confirm the data is correct.",
+    "msgstr": "revisar os campos afetados e confirmar que os dados estão corretos."
+  },
+  {
+    "msgid": "This error was already resolved. Refreshing the page.",
+    "msgstr": "Esse erro já foi resolvido. Atualizando a página."
+  },
+  {
+    "msgid": "This record had encoding issues that could not be repaired, so it cannot be loaded for editing.",
+    "msgstr": "Este registro possui problemas de codificação que não podem ser reparados, portanto não pode ser carregado para edição."
+  },
+  {
+    "msgid": "This record could not be saved as-is and was automatically modified before saving. The record has been saved successfully, but please review it to ensure the data is correct. If data appears to be missing or incorrect, edit and re-save the record.",
+    "msgstr": "Este registro não pôde ser salvo como está e foi modificado automaticamente antes do salvamento. O registro foi salvo com sucesso, mas revise-o para garantir que os dados estejam corretos. Se os dados parecem ausentes ou incorretos, edite e salve novamente o registro."
+  },
+  {
+    "msgid": "has metadata that cannot be read, so the records cannot be merged. Please repair the record first.",
+    "msgstr": "possui metadados que não podem ser lidos, portanto os registros não podem ser mesclados. Repare o registro primeiro."
+  },
+  {
+    "msgid": "The merged record could not be saved because it contains characters that are not valid XML. The merge has been aborted.",
+    "msgstr": "O registro mesclado não pôde ser salvo porque contém caracteres inválidos para XML. O processo de mesclagem foi cancelado."
+  },
+  {
+    "msgid": "The merged record could not be saved as-is and was automatically modified before saving. Please ",
+    "msgstr": "O registro mesclado não pôde ser salvo como está e foi automaticamente modificado antes do salvamento. Por favor "
+  },
+  {
+    "msgid": "had problems that were automatically repaired. If you continue, the merged record will contain the repaired data. ",
+    "msgstr": "houve problemas que foram reparados automaticamente. Se continuar, o registro mesclado conterá os dados reparados. "
+  },
+  {
+    "msgid": "Cannot print more than 1000 barcodes at a time.",
+    "msgstr": "Não é possível imprimir mais de 1000 códigos de barras por vez."
+  }
+]
