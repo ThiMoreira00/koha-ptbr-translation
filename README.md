@@ -28,9 +28,10 @@ koha-ptbr-translation/
 
 - `catalogs/`: catálogos PO originais do Koha.
 - `audit/`: extrações usadas para auditoria das mensagens.
-- `suggestions/`: sugestões de tradução geradas por IA, ainda não aprovadas.
-- `translations/`: traduções revisadas e aprovadas.
-- `build/`: catálogos PO completos gerados pelos scripts.
+- `catalogs/`: catálogos PO originais fornecidos pelo Koha; não devem ser editados.
+- `suggestions/`: sugestões geradas ou revisadas pela IA; ainda não representam traduções aprovadas.
+- `translations/`: traduções revisadas e aprovadas que podem ser aplicadas aos catálogos.
+- `build/`: cópias completas dos catálogos com as traduções aprovadas aplicadas.
 - `scripts/Modelfile`: fonte única das instruções e parâmetros do modelo tradutor.
 - `scripts/translate_with_ai.py`: integração entre os catálogos e o Ollama.
 - `scripts/apply_translations.py`: aplicação das traduções aprovadas aos catálogos originais.
@@ -47,6 +48,23 @@ Instale a dependência:
 ```powershell
 py -m pip install polib
 ```
+
+## Verificar o progresso das traduções
+
+Conte todas as traduções da versão configurada por padrão:
+
+```powershell
+py .\scripts\count_translations.py
+```
+
+Consulte outra versão ou somente um catálogo:
+
+```powershell
+py .\scripts\count_translations.py --version 26.11
+py .\scripts\count_translations.py --catalog pt-BR-staff-prog.po
+```
+
+O relatório considera somente entradas não obsoletas e não plurais. As entradas marcadas como `fuzzy` são informadas separadamente.
 
 ## Configurar o modelo de tradução
 
@@ -138,7 +156,21 @@ Revise cada sugestão antes de aprová-la. Confira especialmente:
 - tags HTML/XML, código e sintaxe de templates;
 - clareza, concordância e consistência com traduções existentes.
 
-Copie somente as entradas aprovadas para o arquivo JSON correspondente em `translations/26.11/`. A pasta `suggestions/` não é aplicada automaticamente ao catálogo final.
+Edite o JSON em `suggestions/26.11/`. Isso não aprova as entradas automaticamente.
+
+Quando terminar a revisão, aprovar todas as sugestões do catálogo é suficiente:
+
+```powershell
+py .\scripts\approve_translations.py --version 26.11 --catalog pt-BR-staff-prog.po
+```
+
+Por padrão, o script mescla as sugestões aprovadas no JSON correspondente em `translations/26.11/`, atualizando entradas já existentes e preservando entradas aprovadas anteriormente. Para substituir completamente o arquivo aprovado pelas sugestões atuais, use:
+
+```powershell
+py .\scripts\approve_translations.py --version 26.11 --catalog pt-BR-staff-prog.po --replace
+```
+
+A pasta `suggestions/` não é aplicada automaticamente ao catálogo final.
 
 ## Aplicar traduções aprovadas
 
