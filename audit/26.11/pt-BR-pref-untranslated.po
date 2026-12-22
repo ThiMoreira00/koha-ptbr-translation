@@ -1,0 +1,131 @@
+# Compendium of pt_BR.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha 26.11.00.000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-05-02 07:29-0300\n"
+"PO-Revision-Date: 2026-10-24 03:00+0000\n"
+"Last-Translator: Rebeca Moura <rebecamoura@ibict.br>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: pt-BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.16.2\n"
+"X-Pootle-Revision: 1\n"
+"X-Pootle-Path: /pt_BR/22.11/pt-BR-pref.po\n"
+"X-POOTLE-MTIME: 1697570622.456535\n"
+
+# Accounting > Features > CashupPaymentTypes
+msgid ""
+"accounting.pref#CashupPaymentTypes# Each selected type gets its own expected/"
+"actual row in the Complete cashup modal. Drag to reorder. Payment types not "
+"selected here still count towards the register total and appear in the "
+"cashup summary as \"Taken elsewhere\", but are not part of the amount "
+"reconciled at cashup."
+msgstr ""
+
+# Accounting > Features > CashupPaymentTypes
+msgid ""
+"accounting.pref#CashupPaymentTypes# Include the following payment types in "
+"the cashup reconciliation workflow, in this order:"
+msgstr ""
+
+# Authorities > Linker > LinkerUseFrameworkAuthTypes
+msgid ""
+"authorities.pref#LinkerUseFrameworkAuthTypes# authority types defined in "
+"MARC bibliographic frameworks when linking headings to authorities (MARC21 "
+"only). When enabled, the authority type configured in the Default framework "
+"will be used instead of the hardcoded MARC21 defaults for tags Koha already "
+"treats as headings. It cannot add linking for a tag Koha does not otherwise "
+"recognise as a heading field."
+msgstr ""
+
+# Circulation > Checkin policy > AutomaticConfirmTransfer
+msgid ""
+"circulation.pref#AutomaticConfirmTransfer# automatically confirm (send) a "
+"transfer that already exists when its check-in dialog is dismissed without "
+"choosing an option, for example the replacement transfer of a wrong "
+"transfer. This only applies when <a href=\"/cgi-bin/koha/admin/"
+"preferences.pl?"
+"op=search&searchfield=TransfersBlockCirc\">TransfersBlockCirc</a> is set to "
+"\"Don't block\". A transfer that was not created yet is never created by "
+"dismissing the dialog, and the options of the dialog (OK, Print slip, Cancel "
+"transfer, Ignore, No) are not affected."
+msgstr ""
+
+# Enhanced content > Local or remote cover images > CustomCoverImages
+msgid ""
+"enhanced_content.pref#CustomCoverImages# <br/><strong>NOTE:</strong> If "
+"Content Security Policy is enabled in the OPAC (opac csp_mode in koha-"
+"conf.xml), a system administrator must allow these cover images. The sources "
+"to add are documented in koha-conf.xml."
+msgstr ""
+
+# Enhanced content > Google > GoogleJackets
+msgid ""
+"enhanced_content.pref#GoogleJackets# <br/><strong>NOTE:</strong> If Content "
+"Security Policy is enabled in the OPAC (opac csp_mode in koha-conf.xml), a "
+"system administrator must allow these cover images. The sources to add are "
+"documented in koha-conf.xml."
+msgstr ""
+
+# Enhanced content > Amazon > OPACAmazonCoverImages
+msgid ""
+"enhanced_content.pref#OPACAmazonCoverImages# <br/><strong>NOTE:</strong> If "
+"Content Security Policy is enabled in the OPAC (opac csp_mode in koha-"
+"conf.xml), a system administrator must allow these cover images. The sources "
+"to add are documented in koha-conf.xml."
+msgstr ""
+
+# Enhanced content > Coce cover images cache > OpacCoce
+msgid ""
+"enhanced_content.pref#OpacCoce# <br/><strong>NOTE:</strong> If Content "
+"Security Policy is enabled in the OPAC (opac csp_mode in koha-conf.xml), a "
+"system administrator must allow these cover images. The sources to add are "
+"documented in koha-conf.xml."
+msgstr ""
+
+# Enhanced content > Open Library > OpenLibraryCovers
+msgid ""
+"enhanced_content.pref#OpenLibraryCovers# <br/><strong>NOTE:</strong> If "
+"Content Security Policy is enabled in the OPAC (opac csp_mode in koha-"
+"conf.xml), a system administrator must allow these cover images. The sources "
+"to add are documented in koha-conf.xml."
+msgstr ""
+
+# Enhanced content > Syndetics > SyndeticsCoverImages
+msgid ""
+"enhanced_content.pref#SyndeticsCoverImages# <br/><strong>NOTE:</strong> If "
+"Content Security Policy is enabled in the OPAC (opac csp_mode in koha-"
+"conf.xml), a system administrator must allow these cover images. The sources "
+"to add are documented in koha-conf.xml."
+msgstr ""
+
+# Logging > Logging > MarcModificationTemplatesLog
+msgid ""
+"logs.pref#MarcModificationTemplatesLog#  when MARC modification templates "
+"are created, changed or deleted."
+msgstr ""
+
+# Patrons > Notices and notifications > NoticesManagement
+msgid ""
+"patrons.pref#NoticesManagement# the interface to view and print generated "
+"notices."
+msgstr ""
+
+# Staff interface > Appearance > ReportsRunInBackground
+msgid ""
+"staff_interface.pref#ReportsRunInBackground# When running a saved SQL report"
+msgstr ""
+
+# Staff interface > Appearance > ReportsRunInBackground
+msgid ""
+"staff_interface.pref#ReportsRunInBackground# always run as a background job"
+msgstr ""
+
+# Staff interface > Appearance > ReportsRunInBackground
+msgid ""
+"staff_interface.pref#ReportsRunInBackground# always run in the foreground"
+msgstr ""

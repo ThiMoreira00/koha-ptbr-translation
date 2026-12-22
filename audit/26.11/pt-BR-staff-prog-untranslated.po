@@ -1,0 +1,272 @@
+# Compendium of pt_BR.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha 26.11.00.000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 03:07+0000\n"
+"PO-Revision-Date: 2026-10-24 03:00+0000\n"
+"Last-Translator: Rebeca Moura <rebecamoura@ibict.br>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: pt-BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.16.2\n"
+"X-Pootle-Revision: 1\n"
+"X-Pootle-Path: /pt_BR/22.11/pt-BR-staff-prog.po\n"
+"X-POOTLE-MTIME: 1698787556.211026\n"
+
+#. %1$s:  biblio_link | $raw 
+#: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_modification.inc:50
+#, c-format
+msgid ""
+"Items were added to bibliographic record %s, but the record itself has not "
+"been modified. Its record source is locked and you do not have permission to "
+"edit it."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/erm_sushi_harvester.inc:104
+#, c-format
+msgid ""
+"Only the Regular usage is stored, the usage for text and data mining (TDM) "
+"is not."
+msgstr ""
+
+#. %1$s:  report.row_count | html 
+#: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/run_report.inc:9
+#, c-format
+msgid "Report completed. %s rows returned."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:32
+#, c-format
+msgid ""
+"These saved report results do not exist, or the report they belong to has "
+"been deleted."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/metadata_repairs.inc:9
+#, c-format
+msgid ""
+"This record had problems that were automatically repaired when it was last "
+"saved or loaded."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/modals/extend_booking.inc:27
+#, c-format
+msgid ""
+"Dates blocked in the picker are unavailable due to other bookings on this "
+"item"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:666
+#, c-format
+msgid "Test the SIP2 messages a SIP2 account would return "
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:675
+#, c-format
+msgid "Delete item lists owned by others / public "
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:1084
+#, c-format
+msgid "DOMPurify.js"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:1202
+#, c-format
+msgid "Tannin gettext localization library v1.2.0"
+msgstr ""
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:372
+msgid "This group will be unlinked from all record sources. Continue?"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/MARCdetail.tt:73
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:107
+#, c-format
+msgid "to review the affected fields and confirm the data is correct."
+msgstr ""
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:98
+msgid "This error was already resolved. Refreshing the page."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:918
+#, c-format
+msgid ""
+"This record had encoding issues that could not be repaired, so it cannot be "
+"loaded for editing."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:927
+#, c-format
+msgid ""
+"This record could not be saved as-is and was automatically modified before "
+"saving. The record has been saved successfully, but please review it to "
+"ensure the data is correct. If data appears to be missing or incorrect, edit "
+"and re-save the record."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:66
+#, c-format
+msgid ""
+"has metadata that cannot be read, so the records cannot be merged. Please "
+"repair the record first."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:71
+#, c-format
+msgid ""
+"The merged record could not be saved because it contains characters that are "
+"not valid XML. The merge has been aborted."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:85
+#, c-format
+msgid ""
+"The merged record could not be saved as-is and was automatically modified "
+"before saving. Please "
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:140
+#, c-format
+msgid ""
+"had problems that were automatically repaired. If you continue, the merged "
+"record will contain the repaired data. "
+msgstr ""
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-edit-range.tt:58
+msgid "Cannot print more than 1000 barcodes at a time."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:58
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:135
+#, c-format
+msgid ""
+"The notice was converted to a print notice, which is waiting to be printed."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:61
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:138
+#, c-format
+msgid ", as a print notice of the Patrons module."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:61
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:138
+#, c-format
+msgid ""
+"The notice cannot be converted to a print notice because the "
+"CONVERTED_TO_PRINT notice does not exist. Create it in "
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:65
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:142
+#, c-format
+msgid ""
+"The notice cannot be converted to a print notice because the "
+"CONVERTED_TO_PRINT notice has an error. Check it in "
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:73
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:150
+#, c-format
+msgid "Printing a notice will mark it as printed."
+msgstr ""
+
+#. For the first occurrence,
+#. %1$s:  matches.0 | html 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:179
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:259
+#, c-format
+msgid "Converted to print notice %s"
+msgstr ""
+
+#. IFRAME
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/print_notice.tt:33
+msgid "[% t("
+msgstr ""
+
+#. TH
+#: koha-tmpl/intranet-tmpl/prog/en/modules/pos/registers.tt:172
+#: koha-tmpl/intranet-tmpl/prog/en/modules/pos/registers.tt:173
+msgid ""
+"Total across all payment types; bankable subset (%s) shown in parentheses"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:1648
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:1789
+#, c-format
+msgid "Both"
+msgstr ""
+
+#. SPAN
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:3062
+msgid "[% labels.join("
+msgstr ""
+
+#. %1$s:  new_job_id | html 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:54
+#, c-format
+msgid "Your report has been queued as job #%s. It is highlighted below. "
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:72
+#, c-format
+msgid "No reports are running right now."
+msgstr ""
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
+msgid "%sh %sm"
+msgstr ""
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
+msgid "%sm %ss"
+msgstr ""
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
+msgid "Could not cancel the job: %s"
+msgstr ""
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/jobs.tt:159
+msgid "The saved report this job referenced no longer exists"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_record_modification.tt:305
+#, c-format
+msgid ""
+"The selected template changes the record source and you do not have "
+"permission to set record sources."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/marc_modification_templates.tt:165
+#, c-format
+msgid ""
+"The record source is set on bibliographic records modified with this "
+"template. It is ignored for authority records."
+msgstr ""
+
+#. %1$s:  limit | html 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/notices.tt:153
+#, c-format
+msgid ""
+"Only the most recent %s notices matching the search are shown, use the "
+"search filters to narrow the results."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/stage-marc-import.tt:70
+#, c-format
+msgid ""
+"The selected modification template sets a record source and you do not have "
+"permission to set record sources."
+msgstr ""

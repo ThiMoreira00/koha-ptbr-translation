@@ -1,0 +1,23 @@
+# Compendium of pt_BR.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha 26.11.00.000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-25 03:01+0000\n"
+"PO-Revision-Date: 2026-10-24 03:00+0000\n"
+"Last-Translator: Rebeca Moura <rebecamoura@ibict.br>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: pt-BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.16.2\n"
+"X-Pootle-Revision: 1\n"
+"X-Pootle-Path: /pt_BR/22.11/pt-BR-opac-bootstrap.po\n"
+"X-POOTLE-MTIME: 1698352900.552588\n"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:144
+#, c-format
+msgid "Remember me (do not use on public computers)"
+msgstr ""

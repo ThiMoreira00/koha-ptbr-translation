@@ -1,0 +1,24 @@
+# Compendium of pt_BR.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha 26.11.00.000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-19 03:01+0000\n"
+"PO-Revision-Date: 2026-10-24 03:00+0000\n"
+"Last-Translator: Rebeca Moura <rebecamoura@ibict.br>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: pt-BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.16.2\n"
+"X-Pootle-Revision: 1\n"
+"X-Pootle-Path: /pt_BR/22.11/pt-BR-marc-MARC21.po\n"
+"X-POOTLE-MTIME: 1690292022.976572\n"
+
+#: koha-tmpl/intranet-tmpl/prog/en/data/marc21_field_006.xml:564
+#: koha-tmpl/intranet-tmpl/prog/en/data/marc21_field_008.xml:1160
+#, c-format
+msgid "Serial podcast"
+msgstr ""
