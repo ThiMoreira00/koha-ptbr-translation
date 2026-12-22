@@ -1,0 +1,22 @@
+[
+  {
+    "msgid": "Report completed. %s rows returned.",
+    "msgstr": "Relatório concluído. %s linhas retornadas."
+  },
+  {
+    "msgid": "Both",
+    "msgstr": "Ambos"
+  },
+  {
+    "msgid": "Printing a notice will mark it as printed.",
+    "msgstr": "A impressão de uma notificação irá marcá-la como impressa."
+  },
+  {
+    "msgid": "This error was already resolved. Refreshing the page.",
+    "msgstr": "Este erro já foi resolvido. Atualizando a página."
+  },
+  {
+    "msgid": "Cannot print more than 1000 barcodes at a time.",
+    "msgstr": "Não é possível imprimir mais de 1.000 códigos de barras por vez."
+  }
+]
