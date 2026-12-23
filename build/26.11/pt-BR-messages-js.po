@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 26.11.00.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-19 03:01+0000\n"
-"PO-Revision-Date: 2026-12-23 15:15-0300\n"
+"PO-Revision-Date: 2026-12-23 15:29-0300\n"
 "Last-Translator: Thiago Moreira <thi.moreira@outlook.com.br>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-BR\n"
@@ -3763,7 +3763,7 @@ msgstr "Prazo de empréstimo"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:263
 msgid "Lead/trail conflict"
-msgstr ""
+msgstr "Conflito de liderança/seguidora"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:264
 #: koha-tmpl/intranet-tmpl/prog/js/vue/lib/booking/composables/useBookingCalendarMaps.js:171
@@ -3775,29 +3775,31 @@ msgstr "Grupos de bibliotecas"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:320
 #, javascript-format
 msgid "Booking period limited to checkout length (%s days)"
-msgstr ""
+msgstr "Período da reserva limitado ao comprimento do empréstimo (%s dias)"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:322
 msgid "Booking period limited to checkout length"
-msgstr ""
+msgstr "Período da reserva limitado ao do empréstimo"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:325
 #, javascript-format
 msgid "Booking period limited to checkout length with renewals (%s days)"
 msgstr ""
+"Período da reserva limitado ao comprimento do empréstimo com renovações (%s "
+"dias)"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:328
 msgid "Booking period limited to checkout length with renewals"
-msgstr ""
+msgstr "Período da reserva limitado ao tempo do empréstimo com renovações"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:332
 #, javascript-format
 msgid "Booking period limited by circulation rules (%s days)"
-msgstr ""
+msgstr "Período da reserva limitado pelas regras de empréstimo (%s dias)"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:334
 msgid "Booking period limited by circulation rules"
-msgstr ""
+msgstr "Período da reserva limitado pelas regras de empréstimo."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:342
 #, javascript-format
@@ -3835,6 +3837,8 @@ msgid ""
 "Scan all barcodes of items found in the bundle. Missing items will be marked"
 " as lost."
 msgstr ""
+"Escanear todos os códigos de barras dos exemplares encontrados no lote. Os "
+"exemplares ausentes serão marcados como perdidos."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/BundleVerificationModal.vue:52
 #, fuzzy
@@ -3870,7 +3874,7 @@ msgstr "modificado"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/BundleVerificationModal.vue:142
 msgid "Lost"
-msgstr ""
+msgstr "Exemplar perdido"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/BundleVerificationModal.vue:145
 #, fuzzy
@@ -3890,15 +3894,15 @@ msgstr "%s novos itens adicionados."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/BundleVerificationModal.vue:174
 msgid "Scan barcodes of items found in the bundle"
-msgstr ""
+msgstr "Escanear os códigos de barras dos exemplares encontrados no lote."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/BundleVerificationModal.vue:194
 msgid "Check in, mark missing lost (Y)"
-msgstr ""
+msgstr "Devolver, marcar como perdido"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/BundleVerificationModal.vue:203
 msgid "Check in, verify later (L)"
-msgstr ""
+msgstr "Devolver, verificar posteriormente (L)"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/BundleVerificationModal.vue:212
 #, fuzzy
@@ -3926,7 +3930,7 @@ msgstr "Biblioteca de Origem"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:40
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:393
 msgid "Transfer to"
-msgstr ""
+msgstr "Enviar transferência"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:43
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:394
@@ -4005,15 +4009,15 @@ msgstr "não está emprestado"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:260
 msgid "Blocked"
-msgstr ""
+msgstr "Bloqueado"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:284
 msgid "Reopen"
-msgstr ""
+msgstr "Reabrir"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:294
 msgid "Materials:"
-msgstr ""
+msgstr "Materiais"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:324
 #, fuzzy
@@ -4039,7 +4043,7 @@ msgstr "Nenhum correspondente encontrado"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:575
 msgid "Transfer needed"
-msgstr ""
+msgstr "Transferência necessária"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:577
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/ConfirmationModal.vue:895
@@ -4067,12 +4071,12 @@ msgstr "manualmente"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:621
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/ConfirmationModal.vue:1005
 msgid "Stock rotation advance"
-msgstr ""
+msgstr "Avanço da rotação do estoque"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:622
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/ConfirmationModal.vue:1006
 msgid "Stock rotation repatriation"
-msgstr ""
+msgstr "Rotação do estoque – devolução ao país de origem"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:623
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/ConfirmationModal.vue:1007
@@ -4113,7 +4117,7 @@ msgstr "Cancelar reserva"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:630
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/ConfirmationModal.vue:1014
 msgid "Transfer was cancelled whilst in transit"
-msgstr ""
+msgstr "A transferência foi cancelada enquanto estava em trânsito."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:632
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/ConfirmationModal.vue:1016
@@ -4130,7 +4134,7 @@ msgstr "Cancelado"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:634
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/ConfirmationModal.vue:1018
 msgid "Float limit reached"
-msgstr ""
+msgstr "Limite atingido"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:662
 #, fuzzy
@@ -4149,19 +4153,19 @@ msgstr "Cancelado"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:665
 msgid "Was lost"
-msgstr ""
+msgstr "Exemplar perdido"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:666
 msgid "Withdrawn"
-msgstr ""
+msgstr "Baixado do acervo"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:667
 msgid "Transferred"
-msgstr ""
+msgstr "Transferido"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:668
 msgid "Transfer arrived"
-msgstr ""
+msgstr "Transferência chegou"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Circ/Checkin/CheckedInItems.vue:669
 #, fuzzy

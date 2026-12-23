@@ -78,5 +78,105 @@
   {
     "msgid": "Booking availability could not be loaded for this selection.",
     "msgstr": "Não foi possível carregar a disponibilidade para esta seleção."
+  },
+  {
+    "msgid": "Lead/trail conflict",
+    "msgstr": "Conflito de liderança/seguidora"
+  },
+  {
+    "msgid": "Booking period limited to checkout length (%s days)",
+    "msgstr": "Período da reserva limitado ao comprimento do empréstimo (%s dias)"
+  },
+  {
+    "msgid": "Booking period limited to checkout length",
+    "msgstr": "Período da reserva limitado ao do empréstimo"
+  },
+  {
+    "msgid": "Booking period limited to checkout length with renewals (%s days)",
+    "msgstr": "Período da reserva limitado ao comprimento do empréstimo com renovações (%s dias)"
+  },
+  {
+    "msgid": "Booking period limited to checkout length with renewals",
+    "msgstr": "Período da reserva limitado ao tempo do empréstimo com renovações"
+  },
+  {
+    "msgid": "Booking period limited by circulation rules (%s days)",
+    "msgstr": "Período da reserva limitado pelas regras de empréstimo (%s dias)"
+  },
+  {
+    "msgid": "Booking period limited by circulation rules",
+    "msgstr": "Período da reserva limitado pelas regras de empréstimo."
+  },
+  {
+    "msgid": "Scan all barcodes of items found in the bundle. Missing items will be marked as lost.",
+    "msgstr": "Escanear todos os códigos de barras dos exemplares encontrados no lote. Os exemplares ausentes serão marcados como perdidos."
+  },
+  {
+    "msgid": "Lost",
+    "msgstr": "Exemplar perdido"
+  },
+  {
+    "msgid": "Scan barcodes of items found in the bundle",
+    "msgstr": "Escanear os códigos de barras dos exemplares encontrados no lote."
+  },
+  {
+    "msgid": "Check in, mark missing lost (Y)",
+    "msgstr": "Devolver, marcar como perdido"
+  },
+  {
+    "msgid": "Check in, verify later (L)",
+    "msgstr": "Devolver, verificar posteriormente (L)"
+  },
+  {
+    "msgid": "Transfer to",
+    "msgstr": "Enviar transferência"
+  },
+  {
+    "msgid": "Blocked",
+    "msgstr": "Bloqueado"
+  },
+  {
+    "msgid": "Reopen",
+    "msgstr": "Reabrir"
+  },
+  {
+    "msgid": "Materials:",
+    "msgstr": "Materiais"
+  },
+  {
+    "msgid": "Transfer needed",
+    "msgstr": "Transferência necessária"
+  },
+  {
+    "msgid": "Stock rotation advance",
+    "msgstr": "Avanço da rotação do estoque"
+  },
+  {
+    "msgid": "Stock rotation repatriation",
+    "msgstr": "Rotação do estoque – devolução ao país de origem"
+  },
+  {
+    "msgid": "Transfer was cancelled whilst in transit",
+    "msgstr": "A transferência foi cancelada enquanto estava em trânsito."
+  },
+  {
+    "msgid": "Float limit reached",
+    "msgstr": "Limite atingido"
+  },
+  {
+    "msgid": "Was lost",
+    "msgstr": "Exemplar perdido"
+  },
+  {
+    "msgid": "Withdrawn",
+    "msgstr": "Baixado do acervo"
+  },
+  {
+    "msgid": "Transferred",
+    "msgstr": "Transferido"
+  },
+  {
+    "msgid": "Transfer arrived",
+    "msgstr": "Transferência chegou"
   }
 ]
