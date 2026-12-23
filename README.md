@@ -64,7 +64,16 @@ py .\scripts\count_translations.py --version 26.11
 py .\scripts\count_translations.py --catalog pt-BR-staff-prog.po
 ```
 
-O relatório considera somente entradas não obsoletas e não plurais. As entradas marcadas como `fuzzy` são informadas separadamente.
+Por padrão, o contador usa `build/<versão>/` quando o catálogo gerado existe e volta para `catalogs/<versão>/` para catálogos ainda sem build. Isso permite acompanhar o progresso após aplicar traduções aprovadas.
+
+Para escolher explicitamente a origem:
+
+```powershell
+py .\scripts\count_translations.py --source catalog
+py .\scripts\count_translations.py --source build
+```
+
+O relatório considera somente entradas não obsoletas e não plurais. Entradas vazias são consideradas pendentes, e entradas marcadas como `fuzzy` são informadas separadamente.
 
 ## Configurar o modelo de tradução
 
