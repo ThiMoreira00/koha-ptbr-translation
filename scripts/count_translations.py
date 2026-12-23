@@ -13,14 +13,37 @@ def main():
     )
     parser.add_argument("--version", default="26.11")
     parser.add_argument("--catalog")
+    parser.add_argument(
+        "--source",
+        choices=("auto", "catalog", "build"),
+        default="auto",
+        help="Origem automática (build com fallback para catalog), catalog ou build.",
+    )
     args = parser.parse_args()
 
     catalogs_dir = ROOT / "catalogs" / args.version
+    build_dir = ROOT / "build" / args.version
 
     if args.catalog:
-        catalogs = [catalogs_dir / args.catalog]
+        catalog_names = [args.catalog]
     else:
-        catalogs = sorted(catalogs_dir.glob("*.po"))
+        catalog_names = [path.name for path in sorted(catalogs_dir.glob("*.po"))]
+
+    catalogs = []
+    for catalog_name in catalog_names:
+        catalog_path = catalogs_dir / catalog_name
+        build_path = build_dir / catalog_name
+
+        if args.source == "build":
+            source_path = build_path
+        elif args.source == "catalog":
+            source_path = catalog_path
+        elif build_path.exists():
+            source_path = build_path
+        else:
+            source_path = catalog_path
+
+        catalogs.append(source_path)
 
     if not catalogs:
         raise FileNotFoundError(f"Nenhum catálogo encontrado em: {catalogs_dir}")
