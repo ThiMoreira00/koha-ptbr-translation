@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 26.11.00.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-19 03:01+0000\n"
-"PO-Revision-Date: 2026-12-23 15:08-0300\n"
+"PO-Revision-Date: 2026-12-23 15:15-0300\n"
 "Last-Translator: Thiago Moreira <thi.moreira@outlook.com.br>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-BR\n"
@@ -2043,11 +2043,11 @@ msgstr "Dinheiro adicionado ao caixa"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/cashup_summary_modal.js:255
 msgid "Paid out elsewhere"
-msgstr "Recebido em outro local"
+msgstr "Pago em outro local"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/cashup_summary_modal.js:255
 msgid "Taken elsewhere"
-msgstr ""
+msgstr "Recebido em outro local"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/cashup_summary_modal.js:279
 #, fuzzy
@@ -3598,7 +3598,7 @@ msgstr "Mês de início"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingDetailsStep.vue:7
 msgid "Select pickup location and item type or item"
-msgstr ""
+msgstr "Selecione o local de retirada e o tipo de material ou o exemplar"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingDetailsStep.vue:9
 #, fuzzy
@@ -3696,7 +3696,7 @@ msgstr "Selecionando data final"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:13
 msgid "Booking constraints active:"
-msgstr ""
+msgstr "Restrições de reserva ativas:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:23
 #, fuzzy
@@ -3718,10 +3718,13 @@ msgid ""
 "The booking calendar isn't available yet - select a patron, pickup location,"
 " and item type or item, and confirm bookings are available for this record"
 msgstr ""
+"O calendário de reservas ainda não está disponível – selecione um usuário, "
+"uma localização de retirada e um tipo de material ou exemplar, e confirme "
+"que as reservas estão disponíveis para este registro."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:151
 msgid "Booking availability could not be loaded for this selection."
-msgstr ""
+msgstr "Não foi possível carregar a disponibilidade para esta seleção."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Bookings/BookingPeriodStep.vue:160
 #, fuzzy

@@ -57,6 +57,26 @@
   },
   {
     "msgid": "Paid out elsewhere",
+    "msgstr": "Pago em outro local"
+  },
+  {
+    "msgid": "Taken elsewhere",
     "msgstr": "Recebido em outro local"
+  },
+  {
+    "msgid": "Select pickup location and item type or item",
+    "msgstr": "Selecione o local de retirada e o tipo de material ou o exemplar"
+  },
+  {
+    "msgid": "Booking constraints active:",
+    "msgstr": "Restrições de reserva ativas:"
+  },
+  {
+    "msgid": "The booking calendar isn't available yet - select a patron, pickup location, and item type or item, and confirm bookings are available for this record",
+    "msgstr": "O calendário de reservas ainda não está disponível – selecione um usuário, uma localização de retirada e um tipo de material ou exemplar, e confirme que as reservas estão disponíveis para este registro."
+  },
+  {
+    "msgid": "Booking availability could not be loaded for this selection.",
+    "msgstr": "Não foi possível carregar a disponibilidade para esta seleção."
   }
 ]
