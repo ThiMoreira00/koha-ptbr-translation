@@ -81,23 +81,23 @@
   },
   {
     "msgid": "Lead/trail conflict",
-    "msgstr": "Conflito de liderança/seguidora"
+    "msgstr": "Conflito de exemplar principal e exemplar subsequente"
   },
   {
     "msgid": "Booking period limited to checkout length (%s days)",
-    "msgstr": "Período da reserva limitado ao comprimento do empréstimo (%s dias)"
+    "msgstr": "Período da reserva limitado à duração do empréstimo (%s dias)"
   },
   {
     "msgid": "Booking period limited to checkout length",
-    "msgstr": "Período da reserva limitado ao do empréstimo"
+    "msgstr": "Período da reserva limitado à duração do empréstimo"
   },
   {
     "msgid": "Booking period limited to checkout length with renewals (%s days)",
-    "msgstr": "Período da reserva limitado ao comprimento do empréstimo com renovações (%s dias)"
+    "msgstr": "Período da reserva limitado à duração do empréstimo com renovações (%s dias)"
   },
   {
     "msgid": "Booking period limited to checkout length with renewals",
-    "msgstr": "Período da reserva limitado ao tempo do empréstimo com renovações"
+    "msgstr": "Período da reserva limitado à duração do empréstimo com renovações"
   },
   {
     "msgid": "Booking period limited by circulation rules (%s days)",
@@ -141,7 +141,7 @@
   },
   {
     "msgid": "Materials:",
-    "msgstr": "Materiais"
+    "msgstr": "Materiais:"
   },
   {
     "msgid": "Transfer needed",
@@ -149,23 +149,23 @@
   },
   {
     "msgid": "Stock rotation advance",
-    "msgstr": "Avanço da rotação do estoque"
+    "msgstr": "Avanço da rotação de exemplares"
   },
   {
     "msgid": "Stock rotation repatriation",
-    "msgstr": "Rotação do estoque – devolução ao país de origem"
+    "msgstr": "Retorno dos exemplares à biblioteca de origem"
   },
   {
     "msgid": "Transfer was cancelled whilst in transit",
-    "msgstr": "A transferência foi cancelada enquanto estava em trânsito."
+    "msgstr": "A transferência foi cancelada enquanto o exemplar estava em trânsito."
   },
   {
     "msgid": "Float limit reached",
-    "msgstr": "Limite atingido"
+    "msgstr": "Limite de circulação atingido"
   },
   {
     "msgid": "Was lost",
-    "msgstr": "Exemplar perdido"
+    "msgstr": "Marcado como perdido"
   },
   {
     "msgid": "Withdrawn",
@@ -178,5 +178,105 @@
   {
     "msgid": "Transfer arrived",
     "msgstr": "Transferência chegou"
+  },
+  {
+    "msgid": "Lost fee refunded",
+    "msgstr": "Cobrança por exemplar perdido reembolsada"
+  },
+  {
+    "msgid": "Lost fee charged",
+    "msgstr": "Cobrança por exemplar perdido efetuada"
+  },
+  {
+    "msgid": "Lost fee restored",
+    "msgstr": "Cobranças por exemplares perdidos restabelecidas"
+  },
+  {
+    "msgid": "Belongs to a bundle",
+    "msgstr": "Pertence a um conjunto de exemplares"
+  },
+  {
+    "msgid": "Bundle had missing items",
+    "msgstr": "O conjunto continha exemplares faltantes"
+  },
+  {
+    "msgid": "Bundle had unexpected items",
+    "msgstr": "O conjunto continha exemplares não previstos"
+  },
+  {
+    "msgid": "Transfer declined",
+    "msgstr": "Transferência recusada"
+  },
+  {
+    "msgid": "Transfer left as it is",
+    "msgstr": "Transferência mantida sem alterações"
+  },
+  {
+    "msgid": "Declined",
+    "msgstr": "Recusado"
+  },
+  {
+    "msgid": "Specify return date (%s):",
+    "msgstr": "Informe a data de devolução prevista (%s):"
+  },
+  {
+    "msgid": "Specify return date:",
+    "msgstr": "Informe a data de devolução prevista:"
+  },
+  {
+    "msgid": "Remember return date for next check in",
+    "msgstr": "Lembrar da data de devolução prevista para a próxima devolução de exemplares"
+  },
+  {
+    "msgid": "Forgive overdue charges",
+    "msgstr": "Perdoar multas por atraso"
+  },
+  {
+    "msgid": "Book drop mode",
+    "msgstr": "Modo de devolução de exemplares"
+  },
+  {
+    "msgid": "Effective checkin date is %s",
+    "msgstr": "Data efetiva de devolução é %s"
+  },
+  {
+    "msgid": "Forgive fees for manually expired holds",
+    "msgstr": "Perdoar as taxas de reservas expiradas manualmente"
+  },
+  {
+    "msgid": "Please confirm that the accompanying materials are present:",
+    "msgstr": "Por favor, confirme se os materiais que acompanham o exemplar estão presentes:"
+  },
+  {
+    "msgid": "This item is a bundle. Please verify bundle contents before confirming check in.",
+    "msgstr": "Este exemplar faz parte de um conjunto. Verifique os exemplares que compõem o conjunto antes de confirmar a devolução."
+  },
+  {
+    "msgid": "Patron is RESTRICTED",
+    "msgstr": "Usuário está com RESTRIÇÃO"
+  },
+  {
+    "msgid": "Patron's address is in doubt",
+    "msgstr": "O endereço do usuário é duvidoso"
+  },
+  {
+    "msgid": "Main contact method:",
+    "msgstr": "Principal meio de contato:"
+  },
+  {
+    "msgid": "Transfer to:",
+    "msgstr": "Transferir para:"
+  },
+  {
+    "msgid": "Transfer now?",
+    "msgstr": "Transferir agora?"
+  },
+  {
+    "msgid": "The transfer has already been created. \"Cancel transfer\" cancels it and records the cancellation in the item's transfer history. \"Ignore\" leaves it exactly as it is.",
+    "msgstr": "A transferência já foi registrada. A opção \"Cancelar transferência\" cancela-a e registra o cancelamento no histórico de transferências do exemplar. A opção \"Ignorar\" mantém a situação exatamente como está."
+  },
+  {
+    "msgid": "Transfer required for recall",
+    "msgstr": "Transferência necessária para atender à solicitação de devolução"
   }
 ]
