@@ -1,0 +1,66 @@
+[
+  {
+    "msgid": "accounting.pref#CashupPaymentTypes# Each selected type gets its own expected/actual row in the Complete cashup modal. Drag to reorder. Payment types not selected here still count towards the register total and appear in the cashup summary as \"Taken elsewhere\", but are not part of the amount reconciled at cashup.",
+    "msgstr": "accounting.pref#CashupPaymentTypes# Cada tipo selecionado terá sua própria linha com os valores esperado e realizado na janela de fechamento de caixa. Arraste para reordenar. Os tipos de pagamento não selecionados continuam sendo contabilizados no total do caixa e aparecem no resumo do fechamento como \"Recebido em outro local\", mas não fazem parte do valor conferido no fechamento de caixa."
+  },
+  {
+    "msgid": "accounting.pref#CashupPaymentTypes# Include the following payment types in the cashup reconciliation workflow, in this order:",
+    "msgstr": "accounting.pref#CashupPaymentTypes# Inclua os seguintes tipos de pagamento no fluxo de conferência do fechamento de caixa, nesta ordem:"
+  },
+  {
+    "msgid": "admin.pref#UsageStatsLibraryType# ",
+    "msgstr": "admin.pref#UsageStatsLibraryType# "
+  },
+  {
+    "msgid": "authorities.pref#LinkerUseFrameworkAuthTypes# authority types defined in MARC bibliographic frameworks when linking headings to authorities (MARC21 only). When enabled, the authority type configured in the Default framework will be used instead of the hardcoded MARC21 defaults for tags Koha already treats as headings. It cannot add linking for a tag Koha does not otherwise recognise as a heading field.",
+    "msgstr": "authorities.pref#LinkerUseFrameworkAuthTypes# tipos de autoridade definidos nos frameworks bibliográficos MARC ao vincular cabeçalhos a registros de autoridade (apenas MARC21). Quando ativado, o tipo de autoridade configurado no framework Padrão será utilizado em vez dos valores padrão predefinidos do MARC21 para as tags que o Koha já reconhece como campos de cabeçalho. Essa opção não permite criar vínculos para tags que o Koha não reconhece como campos de cabeçalho."
+  },
+  {
+    "msgid": "circulation.pref#AutomaticConfirmTransfer# automatically confirm (send) a transfer that already exists when its check-in dialog is dismissed without choosing an option, for example the replacement transfer of a wrong transfer. This only applies when <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=TransfersBlockCirc\">TransfersBlockCirc</a> is set to \"Don't block\". A transfer that was not created yet is never created by dismissing the dialog, and the options of the dialog (OK, Print slip, Cancel transfer, Ignore, No) are not affected.",
+    "msgstr": "circulation.pref#AutomaticConfirmTransfer# Confirma (envia) automaticamente uma transferência existente quando a janela de recebimento é fechada sem selecionar nenhuma opção, como no caso da substituição de uma transferência incorreta. Isso só se aplica quando <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=TransfersBlockCirc\">TransfersBlockCirc</a> está definido como \"Não bloquear\". Fechar a janela não cria novas transferências nem altera suas opções (OK, Imprimir comprovante, Cancelar transferência, Ignorar, Não).)"
+  },
+  {
+    "msgid": "enhanced_content.pref#CustomCoverImages# <br/><strong>NOTE:</strong> If Content Security Policy is enabled in the OPAC (opac csp_mode in koha-conf.xml), a system administrator must allow these cover images. The sources to add are documented in koha-conf.xml.",
+    "msgstr": "enhanced_content.pref#CustomCoverImages# <br/><strong>NOTA:</strong> Se a Política de Segurança do Conteúdo (CSP) estiver habilitada no OPAC (opac csp_mode em koha-conf.xml), um administrador do sistema deve permitir essas imagens de capa. As fontes para adicionar estão documentadas em koha-conf.xml."
+  },
+  {
+    "msgid": "enhanced_content.pref#GoogleJackets# <br/><strong>NOTE:</strong> If Content Security Policy is enabled in the OPAC (opac csp_mode in koha-conf.xml), a system administrator must allow these cover images. The sources to add are documented in koha-conf.xml.",
+    "msgstr": "enhanced_content.pref#GoogleJackets# <br/><strong>NOTA:</strong> Se a Política de Segurança do Conteúdo (CSP) estiver habilitada no OPAC (opac csp_mode em koha-conf.xml), um administrador do sistema deve permitir essas imagens de capa. As fontes para adicionar estão documentadas em koha-conf.xml."
+  },
+  {
+    "msgid": "enhanced_content.pref#OPACAmazonCoverImages# <br/><strong>NOTE:</strong> If Content Security Policy is enabled in the OPAC (opac csp_mode in koha-conf.xml), a system administrator must allow these cover images. The sources to add are documented in koha-conf.xml.",
+    "msgstr": "enhanced_content.pref#OPACAmazonCoverImages# <br/><strong>NOTA:</strong> Se a Política de Segurança de Conteúdo (CSP) estiver habilitada no OPAC (opac csp_mode em koha-conf.xml), um administrador do sistema deve permitir essas imagens de capa. As fontes para adicionar estão documentadas em koha-conf.xml."
+  },
+  {
+    "msgid": "enhanced_content.pref#OpacCoce# <br/><strong>NOTE:</strong> If Content Security Policy is enabled in the OPAC (opac csp_mode in koha-conf.xml), a system administrator must allow these cover images. The sources to add are documented in koha-conf.xml.",
+    "msgstr": "enhanced_content.pref#OpacCoce# <br/><strong>NOTA:</strong> Se a Política de Segurança do Conteúdo (CSP) estiver habilitada no OPAC (opac csp_mode em koha-conf.xml), um administrador de sistema deve permitir essas imagens de capa. As fontes para adicionar estão documentadas em koha-conf.xml."
+  },
+  {
+    "msgid": "enhanced_content.pref#OpenLibraryCovers# <br/><strong>NOTE:</strong> If Content Security Policy is enabled in the OPAC (opac csp_mode in koha-conf.xml), a system administrator must allow these cover images. The sources to add are documented in koha-conf.xml.",
+    "msgstr": "enhanced_content.pref#OpenLibraryCovers# <br/><strong>NOTA:</strong> Se a Política de Segurança de Conteúdo (CSP) estiver habilitada no OPAC (opac csp_mode em koha-conf.xml), um administrador do sistema deve permitir essas imagens de capa. As fontes para adicionar estão documentadas em koha-conf.xml."
+  },
+  {
+    "msgid": "enhanced_content.pref#SyndeticsCoverImages# <br/><strong>NOTE:</strong> If Content Security Policy is enabled in the OPAC (opac csp_mode in koha-conf.xml), a system administrator must allow these cover images. The sources to add are documented in koha-conf.xml.",
+    "msgstr": "enhanced_content.pref#SyndeticsCoverImages# <br/><strong>NOTA:</strong> Se a Política de Segurança do Conteúdo (CSP) estiver habilitada no OPAC (opac csp_mode em koha-conf.xml), um administrador de sistema deve permitir essas imagens de capa. As fontes para adicionar estão documentadas em koha-conf.xml."
+  },
+  {
+    "msgid": "logs.pref#MarcModificationTemplatesLog#  when MARC modification templates are created, changed or deleted.",
+    "msgstr": "logs.pref#MarcModificationTemplatesLog# ao criar, alterar ou excluir modelos de modificação do MARC."
+  },
+  {
+    "msgid": "patrons.pref#NoticesManagement# the interface to view and print generated notices.",
+    "msgstr": "patrons.pref#NoticesManagement# interface para visualizar e imprimir avisos gerados."
+  },
+  {
+    "msgid": "staff_interface.pref#ReportsRunInBackground# When running a saved SQL report",
+    "msgstr": "staff_interface.pref#ReportsRunInBackground# Ao executar um relatório SQL salvo"
+  },
+  {
+    "msgid": "staff_interface.pref#ReportsRunInBackground# always run as a background job",
+    "msgstr": "staff_interface.pref#ReportsRunInBackground# executar sempre como tarefa de fundo"
+  },
+  {
+    "msgid": "staff_interface.pref#ReportsRunInBackground# always run in the foreground",
+    "msgstr": "staff_interface.pref#ReportsRunInBackground# sempre executar no primeiro plano"
+  }
+]
