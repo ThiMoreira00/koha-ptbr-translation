@@ -29,9 +29,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--version", default="26.11", help="Versão do Koha (padrão: 26.11).")
     parser.add_argument(
         "--catalog",
-        default="pt-BR-staff-prog.po",
-        help="Nome do catálogo PO dentro de catalogs/<versão>/.",
+        help="Arquivo PO ou caminho para o catálogo (padrão: staff-prog da versão).",
     )
+    parser.add_argument("--all", action="store_true", help="Gera sugestões para todos os catálogos da versão.")
+    parser.add_argument("--output", help="Caminho do JSON de sugestões (somente para um catálogo).")
     parser.add_argument("--model", default=DEFAULT_MODEL, help=f"Modelo Ollama (padrão: {DEFAULT_MODEL}).")
     parser.add_argument("--host", default=DEFAULT_HOST, help=f"Endereço do Ollama (padrão: {DEFAULT_HOST}).")
     parser.add_argument("--limit", type=int, default=0, help="Limita a quantidade de mensagens (0 = todas).")
@@ -83,9 +84,36 @@ def translate_with_ollama(text: str, args: argparse.Namespace) -> str:
 
 def main() -> int:
     args = parse_args()
-    catalog_path = ROOT / "catalogs" / args.version / args.catalog
-    output_path = ROOT / "suggestions" / args.version / f"{Path(args.catalog).stem}.json"
+    if args.all and (args.catalog or args.output):
+        print("Não combine --all com --catalog ou --output.", file=sys.stderr)
+        return 2
 
+    if args.all:
+        catalog_paths = sorted((ROOT / "catalogs" / args.version).glob("*.po"))
+        if not catalog_paths:
+            print(f"Nenhum catálogo encontrado em catalogs/{args.version}.", file=sys.stderr)
+            return 1
+    elif args.catalog:
+        catalog_arg = Path(args.catalog)
+        catalog_path = catalog_arg if catalog_arg.is_absolute() else ROOT / catalog_arg
+        if not catalog_path.is_file() and not catalog_arg.is_absolute():
+            catalog_path = ROOT / "catalogs" / args.version / catalog_arg
+        catalog_paths = [catalog_path]
+    else:
+        catalog_paths = [ROOT / "catalogs" / args.version / "pt-BR-staff-prog.po"]
+
+    failures = 0
+    for catalog_path in catalog_paths:
+        output_path = (
+            Path(args.output) if args.output and Path(args.output).is_absolute()
+            else ROOT / args.output if args.output
+            else ROOT / "suggestions" / args.version / f"{catalog_path.stem}.json"
+        )
+        failures += process_catalog(catalog_path, output_path, args)
+    return 0 if failures == 0 else 2
+
+
+def process_catalog(catalog_path: Path, output_path: Path, args: argparse.Namespace) -> int:
     if not catalog_path.is_file():
         print(f"Catálogo não encontrado: {catalog_path}", file=sys.stderr)
         return 1
@@ -113,6 +141,7 @@ def main() -> int:
             candidates.append(entry)
 
     if not candidates:
+        print(f"\nCatálogo: {catalog_path.relative_to(ROOT) if catalog_path.is_relative_to(ROOT) else catalog_path}")
         print("Nenhuma mensagem vazia e elegível foi encontrada.")
         print(f"Fuzzy ignoradas: {fuzzy_count}; plurais ignoradas: {plural_count}.")
         return 0
@@ -147,11 +176,12 @@ def main() -> int:
         pending = pending[:args.limit]
 
     if not pending:
+        print(f"\nCatálogo: {catalog_path.relative_to(ROOT) if catalog_path.is_relative_to(ROOT) else catalog_path}")
         print("Todas as mensagens elegíveis já possuem sugestões.")
         print("Use --force para gerar novamente as sugestões existentes.")
         return 0
 
-    print(f"Catálogo: {catalog_path.relative_to(ROOT)}")
+    print(f"\nCatálogo: {catalog_path.relative_to(ROOT) if catalog_path.is_relative_to(ROOT) else catalog_path}")
     print(f"Modelo: {args.model}")
     print(f"Mensagens a processar: {len(pending)}")
     print("As instruções de tradução serão fornecidas exclusivamente pelo Modelfile.\n")
@@ -192,7 +222,7 @@ def main() -> int:
     print(f"Plurais ignoradas: {plural_count}")
     print(f"Arquivo:           {output_path.relative_to(ROOT)}")
     print("\nRevise as sugestões antes de copiá-las para translations/.")
-    return 0 if failed == 0 else 2
+    return 0 if failed == 0 else 1
 
 
 if __name__ == "__main__":

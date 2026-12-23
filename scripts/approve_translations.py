@@ -34,7 +34,10 @@ def main():
         description="Aprova sugestões revisadas copiando-as para translations/."
     )
     parser.add_argument("--version", default="26.11")
-    parser.add_argument("--catalog", default="pt-BR-staff-prog.po")
+    parser.add_argument("--catalog", help="Arquivo PO ou caminho para o catálogo.")
+    parser.add_argument("--suggestions", help="Arquivo JSON de sugestões revisadas.")
+    parser.add_argument("--output", help="Arquivo JSON de traduções aprovadas.")
+    parser.add_argument("--all", action="store_true", help="Aprova todos os arquivos JSON de sugestões da versão.")
     parser.add_argument(
         "--replace",
         action="store_true",
@@ -42,13 +45,39 @@ def main():
     )
     args = parser.parse_args()
 
-    stem = Path(args.catalog).stem
-    suggestions_path = ROOT / "suggestions" / args.version / f"{stem}.json"
-    translations_path = ROOT / "translations" / args.version / f"{stem}.json"
+    if args.all and any((args.catalog, args.suggestions, args.output)):
+        parser.error("--all não pode ser combinado com --catalog, --suggestions ou --output.")
 
+    if args.all:
+        suggestions_paths = sorted((ROOT / "suggestions" / args.version).glob("*.json"))
+        if not suggestions_paths:
+            raise FileNotFoundError(f"Nenhum arquivo de sugestões encontrado em suggestions/{args.version}.")
+        for suggestions_path in suggestions_paths:
+            translations_path = ROOT / "translations" / args.version / suggestions_path.name
+            approve_file(suggestions_path, translations_path, args.replace)
+        return
+
+    if args.suggestions:
+        suggestions_arg = Path(args.suggestions)
+        suggestions_path = suggestions_arg if suggestions_arg.is_absolute() else ROOT / suggestions_arg
+    else:
+        stem = Path(args.catalog or "pt-BR-staff-prog.po").stem
+        suggestions_path = ROOT / "suggestions" / args.version / f"{stem}.json"
+
+    output_arg = Path(args.output) if args.output else None
+    output_stem = output_arg.stem if output_arg else suggestions_path.stem
+    translations_path = (
+        output_arg if output_arg and output_arg.is_absolute()
+        else ROOT / output_arg if output_arg
+        else ROOT / "translations" / args.version / f"{output_stem}.json"
+    )
+    approve_file(suggestions_path, translations_path, args.replace)
+
+
+def approve_file(suggestions_path: Path, translations_path: Path, replace: bool) -> None:
     suggestions = load_json(suggestions_path, "sugestões")
 
-    if args.replace:
+    if replace:
         approved = suggestions
         replaced = len(suggestions)
         added = len(suggestions)
@@ -80,10 +109,11 @@ def main():
 
     print(f"Sugestões revisadas: {len(suggestions)}")
     print(f"Entradas aprovadas:  {len(approved)}")
-    if not args.replace:
+    if not replace:
         print(f"Novas:               {added}")
         print(f"Atualizadas:         {replaced}")
-    print(f"Arquivo:             {translations_path.relative_to(ROOT)}")
+    display_path = translations_path.relative_to(ROOT) if translations_path.is_relative_to(ROOT) else translations_path
+    print(f"Arquivo:             {display_path}")
 
 
 if __name__ == "__main__":

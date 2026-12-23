@@ -114,6 +114,18 @@ Com o Ollama em execução e o modelo `koha-translator` criado, execute na raiz 
 py .\scripts\translate_with_ai.py --version 26.11 --catalog pt-BR-staff-prog.po
 ```
 
+Para gerar sugestões para todos os catálogos PO da versão:
+
+```powershell
+py .\scripts\translate_with_ai.py --version 26.11 --all
+```
+
+`--catalog` também aceita um caminho para qualquer arquivo PO. Use `--output` para escolher o caminho do JSON de sugestões:
+
+```powershell
+py .\scripts\translate_with_ai.py --catalog .\catalogs\26.11\pt-BR-opac-bootstrap.po --output .\suggestions\26.11\pt-BR-opac-bootstrap.json
+```
+
 O script:
 
 1. abre `catalogs/26.11/pt-BR-staff-prog.po`;
@@ -173,6 +185,14 @@ Quando terminar a revisão, aprovar todas as sugestões do catálogo é suficien
 py .\scripts\approve_translations.py --version 26.11 --catalog pt-BR-staff-prog.po
 ```
 
+Para aprovar todos os JSON disponíveis em `suggestions/<versão>/`:
+
+```powershell
+py .\scripts\approve_translations.py --version 26.11 --all
+```
+
+`--catalog` aceita o nome ou caminho do arquivo PO. Também é possível indicar diretamente os caminhos JSON com `--suggestions` e `--output`.
+
 Por padrão, o script mescla as sugestões aprovadas no JSON correspondente em `translations/26.11/`, atualizando entradas já existentes e preservando entradas aprovadas anteriormente. Para substituir completamente o arquivo aprovado pelas sugestões atuais, use:
 
 ```powershell
@@ -189,7 +209,19 @@ Depois de revisar e registrar as traduções aprovadas, execute:
 py .\scripts\apply_translations.py
 ```
 
-O script de aplicação lê o catálogo original e o JSON aprovado em `translations/`, e gera uma cópia completa em `build/`.
+Sem argumentos, o script aplica `pt-BR-staff-prog.po`. Para aplicar todos os catálogos que já possuem traduções aprovadas:
+
+```powershell
+py .\scripts\apply_translations.py --version 26.11 --all
+```
+
+Para escolher um catálogo por nome ou caminho:
+
+```powershell
+py .\scripts\apply_translations.py --version 26.11 --catalog pt-BR-opac-bootstrap.po
+```
+
+`--translations` e `--output` aceitam caminhos explícitos. Se apenas `--output` for informado, o nome do arquivo determina o catálogo de entrada e o JSON aprovado correspondente. Catálogos sem JSON aprovado são ignorados no modo `--all`.
 
 O processo não deve modificar o catálogo original. Entradas já traduzidas, fuzzy, ambíguas ou não encontradas são tratadas de forma conservadora, conforme as regras do script.
 
