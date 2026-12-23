@@ -1,0 +1,26 @@
+[
+  {
+    "msgid": "The content of this notice is not displayed because it can contain a password reset link or a security code.",
+    "msgstr": "O conteúdo deste aviso não é exibido, pois pode conter um link de redefinição de senha ou um código de segurança."
+  },
+  {
+    "msgid": "{begin} to {end}",
+    "msgstr": "{begin} a {end}"
+  },
+  {
+    "msgid": "No notices were found to print.",
+    "msgstr": "Nenhum aviso encontrado para impressão."
+  },
+  {
+    "msgid": "This value ({lib}) is limited to other libraries",
+    "msgstr": "Este valor ({lib}) está limitado a outras bibliotecas"
+  },
+  {
+    "msgid": "Private",
+    "msgstr": "Privado"
+  },
+  {
+    "msgid": "Shared",
+    "msgstr": "Compartilhado"
+  }
+]
