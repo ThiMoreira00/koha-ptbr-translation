@@ -1,0 +1,62 @@
+[
+  {
+    "msgid": "Due:",
+    "msgstr": "Data de devolução prevista"
+  },
+  {
+    "msgid": "Extend",
+    "msgstr": "Prorrogar"
+  },
+  {
+    "msgid": "Unable to check for conflicting bookings. Please close this dialog and try again.",
+    "msgstr": "Não foi possível verificar reservas conflitantes. Feche esta janela e tente novamente."
+  },
+  {
+    "msgid": "The new end date would conflict with another booking for this item",
+    "msgstr": "A nova data final entraria em conflito com outra reserva deste exemplar."
+  },
+  {
+    "msgid": "Renewal count limit reached and renewal limit overrides are disabled",
+    "msgstr": "Limite de renovações atingido e exceções ao limite desativadas"
+  },
+  {
+    "msgid": "Failure: the booking could not be extended",
+    "msgstr": "Falha: não foi possível prorrogar a reserva."
+  },
+  {
+    "msgid": "You are not authorized to perform this action.",
+    "msgstr": "Você não tem autorização para realizar esta ação."
+  },
+  {
+    "msgid": "Could not reach the server. Check your connection and try again.",
+    "msgstr": "Não foi possível conectar ao servidor. Verifique sua conexão e tente novamente."
+  },
+  {
+    "msgid": "Invalid response from server: could not parse JSON",
+    "msgstr": "Resposta inválida do servidor: não foi possível interpretar o JSON."
+  },
+  {
+    "msgid": "Reconciliation note for",
+    "msgstr": "Observação de conferência para"
+  },
+  {
+    "msgid": "Balanced",
+    "msgstr": "Equilibrado"
+  },
+  {
+    "msgid": "Reconciliation needed - see discrepancies above",
+    "msgstr": "Conferência necessária – verifique as divergências acima."
+  },
+  {
+    "msgid": "Cash",
+    "msgstr": "Dinheiro"
+  },
+  {
+    "msgid": "{heading} ({payment_type})",
+    "msgstr": "{cabeçalho} ({tipo de pagamento})"
+  },
+  {
+    "msgid": "Paid out elsewhere",
+    "msgstr": "Recebido em outro local"
+  }
+]
