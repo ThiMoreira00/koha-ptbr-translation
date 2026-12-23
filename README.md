@@ -108,6 +108,8 @@ Sempre que o `Modelfile` for alterado, recrie o modelo com o comando `ollama cre
 
 ## Gerar sugestões com IA
 
+As sugestões geradas por IA não são definidas nem validadas por um tradutor especialista e não constituem uma tradução profissional ou integral do Koha. Esta ferramenta serve somente como apoio para traduzir frases selecionadas; cada sugestão deve ser avaliada por uma pessoa antes de ser aprovada e aplicada.
+
 Com o Ollama em execução e o modelo `koha-translator` criado, execute na raiz do repositório:
 
 ```powershell
